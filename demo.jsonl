@@ -1,0 +1,3 @@
+{"id":"returns","relevant":["r1","r2"],"before":["a","r1"],"after":["r2","r1"]}
+{"id":"shipping","relevant":["s"],"before":["s"],"after":["b","s"]}
+{"id":"billing","relevant":["p"],"before":[],"after":["p"]}
